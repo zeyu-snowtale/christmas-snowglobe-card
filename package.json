@@ -1,0 +1,20 @@
+{
+  "name": "christmas-snowglobe-card",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Interactive 3D Christmas snowglobe greeting card with opening letter and gold-glow flip photo charms",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node serve.mjs",
+    "generate:samples": "node scripts/generate-sample-photos.mjs",
+    "verify": "node tests/verify.mjs"
+  },
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.0"
+  }
+}
